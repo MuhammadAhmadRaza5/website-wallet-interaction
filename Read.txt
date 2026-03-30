@@ -1,0 +1,6 @@
+In this frontend, I made the  html and the js files like a website and 
+tried to interact with the wallet using the ethereum window.
+In-Browser gives the window object that we can use and we can 
+interact with the wallet using our frontend. Simpley with the concepts
+of function signature and abi. We can connect the frontend with the
+wallet and this is how websites interact with the web3 world.
